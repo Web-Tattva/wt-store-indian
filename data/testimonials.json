@@ -1,5 +1,26 @@
 [
-  { "name": "Priya S.", "location": "Kothrud", "quote": "On time, polite and the price was exactly what they quoted. Highly recommended.", "rating": 5, "sample": true },
-  { "name": "Amit K.", "location": "Baner", "quote": "Booked on WhatsApp in the morning and the job was done the same afternoon.", "rating": 5, "sample": true },
-  { "name": "Sneha R.", "location": "Viman Nagar", "quote": "Clear explanations and great follow-up. We have signed up for the annual plan.", "rating": 4, "sample": true }
+  {
+    "name": "Priya Deshmukh",
+    "location": "Pune, Maharashtra",
+    "quote": "My Sindoor Bridal Kanjeevaram arrived in a muslin wrap with the Silk Mark tag. The zari lustre in natural wedding light was unforgettable.",
+    "rating": 5,
+    "productTitle": "Sindoor Korvai Bridal Kanjeevaram",
+    "sample": true
+  },
+  {
+    "name": "Kavita Iyer",
+    "location": "Bengaluru, Karnataka",
+    "quote": "Ordered the Neelambari Banarasi for my sister's sangeet. Their WhatsApp stylist even helped match the blouse brocade over video call.",
+    "rating": 5,
+    "productTitle": "Neelambari Kadhua Banarasi Katan",
+    "sample": true
+  },
+  {
+    "name": "Ritu Singhania",
+    "location": "Jaipur, Rajasthan",
+    "quote": "The Chanderi silk-cotton drapes like a dream for office days, and the complimentary fall and pico finishing saved me a tailor visit.",
+    "rating": 5,
+    "productTitle": "Kasturi Ivory Chanderi Silk-Cotton",
+    "sample": true
+  }
 ]

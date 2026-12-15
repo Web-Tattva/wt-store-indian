@@ -1,0 +1,21 @@
+{
+  "title": "Saree Dimensions & Blouse Size Guide",
+  "subtitle": "Standard full-length Indian handloom drape with matching unstitched blouse fabric.",
+  "sareeSpecs": [
+    { "label": "Saree Length", "value": "5.5 metres (standard 6-yard drape)" },
+    { "label": "Blouse Piece", "value": "0.80 – 0.90 metres (unstitched, included)" },
+    { "label": "Saree Width", "value": "1.14 – 1.18 metres (45–46 inches)" },
+    { "label": "Fall & Pico", "value": "Complimentary finishing available on request" }
+  ],
+  "blouseTableTitle": "Custom Blouse Tailoring Reference (in inches)",
+  "columns": ["Size", "Bust", "Waist", "Shoulder", "Sleeve Length"],
+  "rows": [
+    ["XS (32)", "32", "26", "13.5", "9.5"],
+    ["S (34)", "34", "28", "14.0", "10.0"],
+    ["M (36)", "36", "30", "14.5", "10.0"],
+    ["L (38)", "38", "32", "15.0", "10.5"],
+    ["XL (40)", "40", "34", "15.5", "11.0"],
+    ["XXL (42)", "42", "36", "16.0", "11.0"]
+  ],
+  "note": "Need custom blouse stitching or pre-pleated bridal draping? Tap 'Ask on WhatsApp' with your measurements."
+}

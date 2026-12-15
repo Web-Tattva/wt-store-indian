@@ -1,0 +1,392 @@
+[
+  {
+    "slug": "sindoor-bridal-kanjeevaram",
+    "sku": "KHS-KNJ-101",
+    "title": "Sindoor Korvai Bridal Kanjeevaram",
+    "subtitle": "Pure 3-ply mulberry silk with antique gold temple border",
+    "collection": "bridal-wedding",
+    "collections": ["bridal-wedding", "kanjeevaram-heritage"],
+    "fabric": "Pure Mulberry Silk",
+    "weave": "Korvai Handloom",
+    "occasion": "Bridal & Wedding",
+    "price": 24500,
+    "compareAtPrice": 28000,
+    "inStock": true,
+    "featured": true,
+    "badge": "Bridal Pick",
+    "rating": 4.9,
+    "reviewCount": 42,
+    "images": [
+      {
+        "src": "/images/products/kanjeevaram-crimson.webp",
+        "alt": "Sindoor Korvai Bridal Kanjeevaram saree draped view",
+        "width": 800,
+        "height": 1067
+      },
+      {
+        "src": "/images/products/kanjeevaram-crimson-detail.webp",
+        "alt": "Close-up of gold zari temple border on crimson Kanjeevaram silk",
+        "width": 800,
+        "height": 1067
+      }
+    ],
+    "variants": [
+      { "id": "sindoor-gold", "name": "Sindoor Red & Antique Gold", "colorHex": "#8b1e24", "drapeOption": "Unstitched Blouse Included" },
+      { "id": "kumkum-zari", "name": "Kumkum Maroon & Temple Gold", "colorHex": "#66141b", "drapeOption": "With Fall & Pico" }
+    ],
+    "blouseIncluded": true,
+    "lengthMeters": "5.5 m saree + 0.85 m running blouse",
+    "care": "Dry clean only. Store wrapped in unbleached muslin away from direct light.",
+    "description": [
+      "Woven over 18 days on a traditional pit loom in Kanchipuram, this Sindoor Korvai Kanjeevaram pairs deep vermilion silk with a contrasting antique gold zari border.",
+      "Finished with hand-knotted tassels (kuchus) along the pallu and certified by Silk Mark India."
+    ],
+    "highlights": [
+      "Silk Mark certified 100% pure mulberry silk",
+      "Handwoven korvai temple border with tested zari",
+      "Complimentary fall & pico finishing on request",
+      "Includes matching 0.85 m unstitched blouse piece"
+    ]
+  },
+  {
+    "slug": "neelambari-banarasi-katan",
+    "sku": "KHS-BAN-204",
+    "title": "Neelambari Kadhua Banarasi Katan",
+    "subtitle": "Royal peacock blue katan silk with floral kadhua jaal",
+    "collection": "banarasi-brocade",
+    "collections": ["banarasi-brocade", "party-reception", "bridal-wedding"],
+    "fabric": "Pure Katan Silk",
+    "weave": "Kadhua Brocade",
+    "occasion": "Reception & Sangeet",
+    "price": 18900,
+    "compareAtPrice": 21500,
+    "inStock": true,
+    "featured": true,
+    "badge": "Bestseller",
+    "rating": 4.8,
+    "reviewCount": 36,
+    "images": [
+      {
+        "src": "/images/products/banarasi-royal.webp",
+        "alt": "Neelambari Kadhua Banarasi Katan silk saree in royal blue",
+        "width": 800,
+        "height": 1067
+      },
+      {
+        "src": "/images/products/banarasi-royal-detail.webp",
+        "alt": "Floral gold brocade weave detail on royal blue Banarasi saree",
+        "width": 800,
+        "height": 1067
+      }
+    ],
+    "variants": [
+      { "id": "peacock-gold", "name": "Peacock Blue & Gold Zari", "colorHex": "#134e5e", "drapeOption": "Unstitched Blouse Included" },
+      { "id": "midnight-silver", "name": "Midnight Indigo & Antique Zari", "colorHex": "#1e3a5f", "drapeOption": "With Fall & Pico" }
+    ],
+    "blouseIncluded": true,
+    "lengthMeters": "5.5 m saree + 0.9 m brocade blouse",
+    "care": "Dry clean only. Refold along new creases every 3 months.",
+    "description": [
+      "Crafted by third-generation weavers in Madanpura, Varanasi, using the intricate kadhua technique where every motif is individually woven without floating threads at the back.",
+      "A luminous choice for sangeet evenings, receptions, and festive family celebrations."
+    ],
+    "highlights": [
+      "GI-tagged Banarasi handloom katan silk",
+      "Snag-free kadhua weave reverse finish",
+      "Rich zari pallu with shikargah border",
+      "Ships in a keepsake cotton saree bag"
+    ]
+  },
+  {
+    "slug": "kesariya-bandhani-gaji",
+    "sku": "KHS-BND-309",
+    "title": "Kesariya Gaji Silk Bandhani",
+    "subtitle": "Hand-tied Bhujodi bandhej with traditional gota patti border",
+    "collection": "festive-puja",
+    "collections": ["festive-puja", "bridal-wedding"],
+    "fabric": "Gaji Silk",
+    "weave": "Hand-Tied Bandhani",
+    "occasion": "Festive & Puja",
+    "price": 12400,
+    "compareAtPrice": 14200,
+    "inStock": true,
+    "featured": true,
+    "badge": "Festive Special",
+    "rating": 4.9,
+    "reviewCount": 29,
+    "images": [
+      {
+        "src": "/images/products/bandhani-saffron.webp",
+        "alt": "Kesariya Gaji Silk Bandhani saree in saffron and maroon",
+        "width": 800,
+        "height": 1067
+      },
+      {
+        "src": "/images/products/bandhani-saffron-detail.webp",
+        "alt": "Traditional bandhej tie-dye dots and gota patti border detail",
+        "width": 800,
+        "height": 1067
+      }
+    ],
+    "variants": [
+      { "id": "saffron-maroon", "name": "Saffron Marigold & Maroon", "colorHex": "#c2591b", "drapeOption": "Unstitched Blouse Included" },
+      { "id": "haldi-mustard", "name": "Haldi Yellow & Crimson", "colorHex": "#ca8a04", "drapeOption": "With Fall & Pico" }
+    ],
+    "blouseIncluded": true,
+    "lengthMeters": "5.5 m saree + 0.8 m bandhani blouse",
+    "care": "Dry clean only. Do not steam-iron directly over bandhani knots.",
+    "description": [
+      "Featuring over 14,000 tiny hand-tied rai bandhej knots on lustrous Kutch gaji silk, finished with Jaipur's signature gota patti edging.",
+      "Lightweight, vibrant, and deeply auspicious for haldi, Navratri, and Diwali pujas."
+    ],
+    "highlights": [
+      "Authentic hand-tied Bhujodi bandhani",
+      "Supple gaji silk with natural lustre",
+      "Hand-stitched Jaipur gota patti border",
+      "Includes matching bandhani blouse piece"
+    ]
+  },
+  {
+    "slug": "kasturi-ivory-chanderi",
+    "sku": "KHS-CHN-412",
+    "title": "Kasturi Ivory Chanderi Silk-Cotton",
+    "subtitle": "Featherlight handloom Chanderi with rose-gold zari buttis",
+    "collection": "handloom-daily",
+    "collections": ["handloom-daily", "festive-puja"],
+    "fabric": "Chanderi Silk-Cotton",
+    "weave": "Chanderi Handloom",
+    "occasion": "Work & Daywear",
+    "price": 5850,
+    "compareAtPrice": 6800,
+    "inStock": true,
+    "featured": true,
+    "badge": "GI Tagged",
+    "rating": 4.7,
+    "reviewCount": 51,
+    "images": [
+      {
+        "src": "/images/products/chanderi-ivory.webp",
+        "alt": "Kasturi Ivory Chanderi silk-cotton saree with delicate zari buttis",
+        "width": 800,
+        "height": 1067
+      },
+      {
+        "src": "/images/products/chanderi-ivory-detail.webp",
+        "alt": "Sheer handwoven Chanderi weave texture and zari border",
+        "width": 800,
+        "height": 1067
+      }
+    ],
+    "variants": [
+      { "id": "ivory-rosegold", "name": "Ivory & Rose Gold", "colorHex": "#e7dccb", "drapeOption": "Unstitched Blouse Included" },
+      { "id": "sandalwood-gold", "name": "Sandalwood Cream & Antique Gold", "colorHex": "#d6c3a5", "drapeOption": "With Fall & Pico" }
+    ],
+    "blouseIncluded": true,
+    "lengthMeters": "5.5 m saree + 0.85 m blouse piece",
+    "care": "Dry clean first wash, gentle cold hand wash with mild silk detergent thereafter.",
+    "description": [
+      "Woven in Chanderi, Madhya Pradesh, this translucent silk-cotton drape feels weightless through long workdays and daytime poojas.",
+      "Subtle ashrafi buttis and a fine tissue zari border lend quiet sophistication."
+    ],
+    "highlights": [
+      "Breathable mulberry silk warp & fine cotton weft",
+      "Handwoven ashrafi zari buttis",
+      "Effortless pleating for all-day comfort",
+      "Includes matching Chanderi blouse piece"
+    ]
+  },
+  {
+    "slug": "morpankh-emerald-paithani",
+    "sku": "KHS-PAI-518",
+    "title": "Morpankh Emerald Yeola Paithani",
+    "subtitle": "Pure silk Paithani with traditional peacock muniya pallu",
+    "collection": "party-reception",
+    "collections": ["party-reception", "bridal-wedding", "festive-puja"],
+    "fabric": "Pure Mulberry Silk",
+    "weave": "Yeola Tapestry Weave",
+    "occasion": "Reception & Festive",
+    "price": 21900,
+    "compareAtPrice": 24500,
+    "inStock": true,
+    "featured": true,
+    "badge": "Artisan Masterpiece",
+    "rating": 4.9,
+    "reviewCount": 24,
+    "images": [
+      {
+        "src": "/images/products/paithani-emerald.webp",
+        "alt": "Morpankh Emerald Yeola Paithani silk saree with peacock pallu",
+        "width": 800,
+        "height": 1067
+      },
+      {
+        "src": "/images/kanchipuram-detail.webp",
+        "alt": "Intricate handwoven zari border detail on emerald silk",
+        "width": 1400,
+        "height": 821
+      }
+    ],
+    "variants": [
+      { "id": "emerald-peacock", "name": "Emerald Green & Gold", "colorHex": "#14532d", "drapeOption": "Unstitched Blouse Included" },
+      { "id": "paithani-plum", "name": "Royal Plum & Peacock", "colorHex": "#581c87", "drapeOption": "With Fall & Pico" }
+    ],
+    "blouseIncluded": true,
+    "lengthMeters": "5.5 m saree + 0.85 m Paithani border blouse",
+    "care": "Dry clean only. Store in breathable cotton muslin.",
+    "description": [
+      "Handwoven using the centuries-old tapestry technique of Yeola without mechanical jacquards, where both sides of the pallu look identical.",
+      "Iconic bangadi-mor (peacock in a bangle) motifs adorn the shimmering gold pallu."
+    ],
+    "highlights": [
+      "Reversible tapestry-woven Yeola Paithani pallu",
+      "Classic muniya parrot border",
+      "Silk Mark certified pure silk",
+      "Includes matching border blouse piece"
+    ]
+  },
+  {
+    "slug": "aranya-tussar-ghicha",
+    "sku": "KHS-TUS-603",
+    "title": "Aranya Handloom Tussar Ghicha",
+    "subtitle": "Earthy Bhagalpuri tussar silk with temple zari selvage",
+    "collection": "handloom-daily",
+    "collections": ["handloom-daily", "festive-puja"],
+    "fabric": "Tussar Silk",
+    "weave": "Bhagalpuri Handloom",
+    "occasion": "Work & Daywear",
+    "price": 4450,
+    "compareAtPrice": 5200,
+    "inStock": true,
+    "featured": true,
+    "badge": "New Arrival",
+    "rating": 4.7,
+    "reviewCount": 19,
+    "images": [
+      {
+        "src": "/images/products/tussar-heritage.webp",
+        "alt": "Aranya Handloom Tussar Ghicha saree in natural golden beige",
+        "width": 800,
+        "height": 1067
+      },
+      {
+        "src": "/images/handloom-loom.webp",
+        "alt": "Traditional wooden handloom weaving tussar silk threads",
+        "width": 1400,
+        "height": 933
+      }
+    ],
+    "variants": [
+      { "id": "natural-tussar", "name": "Natural Kosa & Crimson Border", "colorHex": "#b48a5a", "drapeOption": "Unstitched Blouse Included" },
+      { "id": "taupe-indigo", "name": "Earthy Taupe & Indigo Border", "colorHex": "#786858", "drapeOption": "With Fall & Pico" }
+    ],
+    "blouseIncluded": true,
+    "lengthMeters": "5.5 m saree + 0.85 m contrast blouse",
+    "care": "Dry clean recommended. Steam press on low silk setting.",
+    "description": [
+      "Celebrating the organic slub texture of wild Bhagalpuri tussar and ghicha yarns, paired with a crisp crimson temple border.",
+      "Softens beautifully with every drape while holding structured pleats."
+    ],
+    "highlights": [
+      "100% hand-spun wild tussar & ghicha silk",
+      "Natural matte sheen with crisp fall",
+      "Contrast handwoven temple border",
+      "Includes matching contrast blouse piece"
+    ]
+  },
+  {
+    "slug": "navratna-patan-patola",
+    "sku": "KHS-PAT-705",
+    "title": "Navratna Patan Patola Silk",
+    "subtitle": "Geometric double-ikat inspired heritage weave with rich pallu",
+    "collection": "festive-puja",
+    "collections": ["festive-puja", "party-reception"],
+    "fabric": "Pure Patola Silk",
+    "weave": "Ikat Handloom",
+    "occasion": "Festive & Puja",
+    "price": 15800,
+    "compareAtPrice": 17900,
+    "inStock": true,
+    "featured": false,
+    "badge": "Limited Loom",
+    "rating": 4.8,
+    "reviewCount": 15,
+    "images": [
+      {
+        "src": "/images/products/patola-festive.webp",
+        "alt": "Navratna Patan Patola silk saree with geometric ikat motifs",
+        "width": 800,
+        "height": 1067
+      },
+      {
+        "src": "/images/artisan-workshop.webp",
+        "alt": "Master weaver working on Patola ikat silk threads",
+        "width": 1400,
+        "height": 960
+      }
+    ],
+    "variants": [
+      { "id": "rani-emerald", "name": "Rani Pink & Emerald", "colorHex": "#9d174d", "drapeOption": "Unstitched Blouse Included" },
+      { "id": "maroon-mustard", "name": "Deep Maroon & Mustard", "colorHex": "#7f1d1d", "drapeOption": "With Fall & Pico" }
+    ],
+    "blouseIncluded": true,
+    "lengthMeters": "5.5 m saree + 0.85 m ikat blouse",
+    "care": "Dry clean only.",
+    "description": [
+      "Vibrant navratna geometric motifs framed by a traditional zari border, echoing the royal court textiles of Gujarat.",
+      "A striking heirloom piece for Garba nights, weddings, and milestone gifting."
+    ],
+    "highlights": [
+      "Precision resist-dyed ikat silk",
+      "Crisp zari border and pallu",
+      "Silk Mark certified",
+      "Includes 0.85 m matching blouse piece"
+    ]
+  },
+  {
+    "slug": "suvarna-kanjeevaram-temple",
+    "sku": "KHS-KNJ-811",
+    "title": "Suvarna Temple Border Kanjeevaram",
+    "subtitle": "Warm amber gold and vermilion handloom Kanjeevaram",
+    "collection": "kanjeevaram-heritage",
+    "collections": ["kanjeevaram-heritage", "bridal-wedding"],
+    "fabric": "Pure Mulberry Silk",
+    "weave": "Korvai Handloom",
+    "occasion": "Bridal & Wedding",
+    "price": 26800,
+    "inStock": true,
+    "featured": false,
+    "badge": "Heirloom",
+    "rating": 5.0,
+    "reviewCount": 18,
+    "images": [
+      {
+        "src": "/images/products/kanjeevaram-crimson-detail.webp",
+        "alt": "Suvarna Temple Border Kanjeevaram in amber gold and vermilion",
+        "width": 800,
+        "height": 1067
+      },
+      {
+        "src": "/images/products/kanjeevaram-crimson.webp",
+        "alt": "Full drape of Suvarna Temple Border Kanjeevaram silk saree",
+        "width": 800,
+        "height": 1067
+      }
+    ],
+    "variants": [
+      { "id": "amber-sindoor", "name": "Amber Gold & Sindoor", "colorHex": "#b45309", "drapeOption": "Unstitched Blouse Included" }
+    ],
+    "blouseIncluded": true,
+    "lengthMeters": "5.5 m saree + 0.85 m contrast blouse",
+    "care": "Dry clean only. Store in breathable muslin.",
+    "description": [
+      "Luminous amber-gold body woven with delicate rudraksham checks and crowned by a broad sindoor temple border.",
+      "Designed as a timeless bridal trousseau centerpiece."
+    ],
+    "highlights": [
+      "Heavy 3-ply Kanchipuram mulberry silk",
+      "Traditional korvai temple border",
+      "Hand-twisted pallu tassels",
+      "Includes contrast silk blouse piece"
+    ]
+  }
+]

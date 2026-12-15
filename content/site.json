@@ -1,253 +1,382 @@
 {
-  "url": "https://example.com",
+  "url": "https://kaverisilks.example.com",
   "locale": "en-IN",
   "business": {
-    "name": "Sample Business",
-    "legalName": "Sample Business Private Limited",
-    "tagline": "Reliable local service, done right.",
-    "description": "Sample Business is a trusted local service provider in Pune. We help families and businesses with friendly, on-time and fairly priced service.",
-    "category": "general",
-    "foundedYear": 2015,
-    "priceRange": "₹₹"
+    "name": "Kaveri Heritage Silks",
+    "legalName": "Kaveri Heritage Silks & Handlooms Pvt. Ltd.",
+    "tagline": "Handwoven Silks & Bridal Trousseau from Master Looms",
+    "description": "Authentic Silk Mark certified Kanjeevaram, Banarasi, Paithani, Chanderi, and Bandhani sarees curated from master weaving clusters across India.",
+    "category": "clothing-store",
+    "foundedYear": 1984,
+    "priceRange": "₹₹₹"
   },
   "contact": {
     "phone": "+91 98765 43210",
     "whatsapp": "919876543210",
-    "whatsappMessage": "Hi {name}, I found you on your website and would like to know more.",
-    "email": "hello@example.com",
+    "whatsappMessage": "Namaste {name}, I would like assistance choosing a saree for an upcoming occasion.",
+    "email": "care@kaverisilks.example.com",
     "address": {
-      "street": "Office 101, Sample Plaza, FC Road",
-      "locality": "Shivajinagar",
-      "city": "Pune",
-      "region": "Maharashtra",
-      "postalCode": "411005",
+      "street": "42 Johari Bazaar, Heritage Haveli",
+      "locality": "Pink City",
+      "city": "Jaipur",
+      "region": "Rajasthan",
+      "postalCode": "302003",
       "country": "India",
       "countryCode": "IN"
     },
     "geo": {
-      "lat": 18.5308,
-      "lng": 73.8475
+      "lat": 26.9206,
+      "lng": 75.8267
     },
     "hours": [
-      { "days": ["Mo", "Tu", "We", "Th", "Fr"], "opens": "09:30", "closes": "19:00" },
-      { "days": ["Sa"], "opens": "10:00", "closes": "16:00" }
+      { "days": ["Mo", "Tu", "We", "Th", "Fr", "Sa"], "opens": "10:30", "closes": "20:30" },
+      { "days": ["Su"], "opens": "11:30", "closes": "19:00" }
     ],
-    "hoursNote": "Closed on Sundays and public holidays."
+    "hoursNote": "Private bridal trousseau appointments available on request."
   },
   "social": [
-    { "platform": "facebook", "url": "https://www.facebook.com/", "label": "Facebook" },
-    { "platform": "instagram", "url": "https://www.instagram.com/", "label": "Instagram" },
-    { "platform": "youtube", "url": "https://www.youtube.com/", "label": "YouTube" },
-    { "platform": "linkedin", "url": "https://www.linkedin.com/", "label": "LinkedIn" }
+    { "platform": "instagram", "url": "https://instagram.com", "label": "Instagram" },
+    { "platform": "facebook", "url": "https://facebook.com", "label": "Facebook" },
+    { "platform": "pinterest", "url": "https://pinterest.com", "label": "Pinterest" }
   ],
-  "youtube": {
-    "channelUrl": "https://www.youtube.com/",
-    "featuredVideoId": "aqz-KE-bpKQ",
-    "featuredVideoTitle": "A short look at how we work"
-  },
+  "youtube": {},
   "nav": {
     "main": [
       { "label": "Home", "href": "/" },
-      { "label": "About", "href": "/about" },
-      { "label": "Services", "href": "/services" },
-      { "label": "Gallery", "href": "/gallery" },
-      { "label": "FAQ", "href": "/faq" },
+      { "label": "Shop All", "href": "/shop" },
+      { "label": "Collections", "href": "/collections" },
+      { "label": "Our Craft", "href": "/about" },
       { "label": "Contact", "href": "/contact" }
     ],
-    "cta": { "label": "Book a visit", "href": "/contact" }
+    "cta": { "label": "Shop Sarees", "href": "/shop" }
   },
   "footer": {
-    "about": "Friendly, reliable local service in Pune since 2015. Call or WhatsApp us any working day.",
+    "about": "Curating GI-tagged handloom sarees and bridal heirlooms from Kanchipuram, Varanasi, Yeola, and Jaipur since 1984.",
     "columns": [
       {
-        "title": "Explore",
+        "title": "Collections",
         "links": [
-          { "label": "About us", "href": "/about" },
-          { "label": "Services", "href": "/services" },
-          { "label": "Gallery", "href": "/gallery" },
-          { "label": "FAQ", "href": "/faq" },
-          { "label": "Contact", "href": "/contact" }
+          { "label": "Bridal & Wedding", "href": "/collections/bridal-wedding" },
+          { "label": "Festive & Puja", "href": "/collections/festive-puja" },
+          { "label": "Kanjeevaram Heritage", "href": "/collections/kanjeevaram-heritage" },
+          { "label": "Banarasi Brocade", "href": "/collections/banarasi-brocade" }
+        ]
+      },
+      {
+        "title": "Customer Care",
+        "links": [
+          { "label": "Shop All Sarees", "href": "/shop" },
+          { "label": "Saved Wishlist", "href": "/wishlist" },
+          { "label": "Search Store", "href": "/search" },
+          { "label": "FAQs & Silk Care", "href": "/faq" },
+          { "label": "Visit Showroom", "href": "/contact" }
         ]
       }
     ],
     "copyright": "© {year} {name}. All rights reserved."
   },
   "seo": {
-    "titleTemplate": "%s | Sample Business",
-    "defaultTitle": "Sample Business | Reliable local service in Pune",
-    "description": "Sample Business offers reliable, fairly priced local services in Pune. Call or WhatsApp to book a visit.",
-    "keywords": ["local service Pune", "Sample Business", "Pune"],
+    "titleTemplate": "%s | Kaveri Heritage Silks",
+    "defaultTitle": "Kaveri Heritage Silks — Handwoven Indian Silk Sarees & Bridal Trousseau",
+    "description": "Shop Silk Mark certified Kanjeevaram, Banarasi, Paithani, Chanderi, and Bandhani sarees online. Cash on Delivery & 7-day easy returns across India.",
+    "keywords": [
+      "Kanjeevaram silk saree",
+      "Banarasi saree online",
+      "bridal saree Jaipur",
+      "handloom silk saree India",
+      "Paithani saree"
+    ],
     "noindex": true
   },
   "compliance": {
-    "cookieNotice": true,
+    "cookieNotice": false,
     "legalPages": {
       "privacy": true,
       "terms": true,
       "refund": true,
-      "shipping": false
+      "shipping": true
     },
-    "legalLastUpdated": "2026-12-01",
-    "jurisdiction": "Pune, Maharashtra"
+    "legalLastUpdated": "2026-01-15",
+    "jurisdiction": "Jaipur, Rajasthan",
+    "gstin": "08AABCK1234F1Z5",
+    "grievanceOfficer": {
+      "name": "Meenakshi Rathore",
+      "email": "care@kaverisilks.example.com"
+    }
   },
   "features": {
     "lite": false,
-    "smoothScroll": false,
+    "smoothScroll": true,
     "whatsappButton": true,
-    "mobileCallBar": true,
+    "mobileCallBar": false,
     "themeToggle": true
   },
   "theme": {
+    "colorPreset": "sindoor",
     "defaultMode": "light"
   },
   "demoBadge": {
     "enabled": true,
-    "label": "Demo website by Web Tattva",
+    "label": "Web Tattva Demo",
     "href": "https://webtattva.com"
   },
   "forms": {
     "endpoint": ""
   },
+  "blocks": {
+    "trustBadges": {
+      "eyebrow": "The Kaveri Promise",
+      "title": "Woven with Purity, Delivered with Care",
+      "subtitle": "Every saree is hand-inspected in Jaipur and backed by Silk Mark certification."
+    },
+    "collections": {
+      "eyebrow": "Curated by Occasion",
+      "title": "Shop by Celebration & Weave",
+      "subtitle": "From muhurtham Kanjeevarams to effortless Chanderi daywear, find the drape meant for your moment."
+    },
+    "featuredProducts": {
+      "eyebrow": "Signature Looms",
+      "title": "Festive & Bridal Favourites",
+      "subtitle": "Hover any drape to inspect its zari pallu, or open Quick View to pick variants."
+    },
+    "craftStory": {
+      "eyebrow": "Loom to Wardrobe",
+      "title": "Forty Years of Sustaining India's Master Weavers",
+      "subtitle": "Direct partnerships with 180+ weaving families across Kanchipuram, Varanasi, Yeola, and Bhuj.",
+      "paragraphs": [
+        "Every Kaveri saree begins on a wooden pit loom where three-ply mulberry silk and tested zari are interlaced by hand—taking anywhere from seven to twenty-five days per drape.",
+        "By working directly with master weaver cooperatives without middlemen, we ensure fair wages for artisans and genuine Silk Mark certified heirlooms for your family."
+      ],
+      "cta": { "label": "Explore Our Heritage", "href": "/about" },
+      "image": {
+        "src": "/images/handloom-loom.webp",
+        "alt": "Master artisan weaving silk saree on a traditional wooden handloom",
+        "width": 1400,
+        "height": 933
+      }
+    },
+    "stats": {
+      "eyebrow": "Heritage in Numbers",
+      "title": "Trusted by Brides & Collectors Across India"
+    },
+    "reviews": {
+      "eyebrow": "Patron Stories",
+      "title": "Cherished Across Generations",
+      "subtitle": "Real notes from brides, families, and handloom lovers who draped Kaveri Silks."
+    },
+    "team": {
+      "eyebrow": "Our Custodians",
+      "title": "Curators & Textile Specialists"
+    },
+    "faq": {
+      "eyebrow": "Good to Know",
+      "title": "Silk Care, Sizing & Delivery FAQs",
+      "subtitle": "Everything you need to know before ordering your heirloom saree."
+    },
+    "cta": {
+      "eyebrow": "Personal Trousseau Styling",
+      "title": "Need Help Choosing for a Wedding or Puja?",
+      "subtitle": "Book a complimentary video-call drape preview with our Jaipur stylists or visit Johari Bazaar.",
+      "primary": { "label": "Browse All Sarees", "href": "/shop" },
+      "secondary": { "label": "Book Video Styling", "href": "/contact" }
+    }
+  },
   "pages": {
     "home": {
       "seo": {
-        "title": "Reliable local service in Pune",
-        "description": "Sample Business offers reliable, fairly priced local services in Pune. Call or WhatsApp to book a visit."
+        "title": "Handwoven Indian Silk Sarees & Bridal Trousseau",
+        "description": "Shop Silk Mark certified Kanjeevaram, Banarasi, Paithani, Chanderi, and Bandhani sarees online. Cash on Delivery & 7-day returns."
       },
       "hero": {
-        "eyebrow": "Serving Pune since 2015",
-        "title": "Reliable local service, done right the first time",
-        "subtitle": "Friendly experts, honest prices and on-time visits. Tell us what you need and we will take it from there.",
-        "primaryCta": { "label": "Book a visit", "href": "/contact" },
-        "secondaryCta": { "label": "Our services", "href": "/services" },
-        "highlights": ["Same-week appointments", "Transparent pricing", "Trained, verified staff"],
+        "eyebrow": "Festive & Bridal Collection 2026",
+        "title": "Heirloom Silks Woven for Auspicious Moments",
+        "subtitle": "Discover pure mulberry Kanjeevarams, kadhua Banarasi brocades, and hand-tied Bandhani—certified by Silk Mark India and shipped insured from Jaipur.",
+        "primaryCta": { "label": "Explore Festive Sarees", "href": "/shop" },
+        "secondaryCta": { "label": "Shop by Occasion", "href": "/collections" },
+        "highlights": [
+          "100% Silk Mark Certified",
+          "Complimentary Fall & Pico",
+          "Cash on Delivery Across India"
+        ],
         "image": {
-          "src": "/images/placeholder-hero.webp",
-          "alt": "Illustration of our team at work",
-          "width": 1200,
-          "height": 900
-        }
+          "src": "/images/hero-saree.webp",
+          "alt": "Crimson and gold Kanjeevaram silk saree displayed inside a Jaipur heritage haveli",
+          "width": 1344,
+          "height": 756
+        },
+        "featuredTag": "Jaipur Flagship · Est. 1984"
       },
-      "services": {
-        "eyebrow": "What we do",
-        "title": "Services built around you",
-        "subtitle": "Pick a service to see what is included, or message us for something custom."
+      "sections": [
+        "trustBadges",
+        "collections",
+        "rangoliDivider",
+        "featuredProducts",
+        "craftStory",
+        "stats",
+        "reviews",
+        "faq",
+        "cta"
+      ]
+    },
+    "shop": {
+      "seo": {
+        "title": "Shop All Sarees",
+        "description": "Filter and shop authentic Kanjeevaram, Banarasi, Paithani, Chanderi, and Bandhani silk sarees in INR."
       },
-      "stats": {
-        "title": "Trusted by our neighbours"
+      "header": {
+        "title": "The Saree Archive",
+        "subtitle": "Filter by occasion, handloom weave, fabric, or budget to find your next heirloom drape."
       },
-      "testimonials": {
-        "eyebrow": "Reviews",
-        "title": "What our customers say"
+      "enquiryOptions": [
+        "Bridal Trousseau Consultation",
+        "Bulk Wedding / Festive Gifting",
+        "Custom Blouse & Fall/Pico",
+        "Order & Delivery Enquiry",
+        "General Store Enquiry"
+      ]
+    },
+    "collections": {
+      "seo": {
+        "title": "Collections by Occasion",
+        "description": "Browse curated Indian saree collections for Bridal & Wedding, Festive & Puja, Kanjeevaram, Banarasi, and Everyday Handloom."
       },
-      "video": {
-        "eyebrow": "Watch",
-        "title": "See how we work",
-        "subtitle": "A two-minute look behind the scenes."
-      },
-      "faq": {
-        "eyebrow": "FAQ",
-        "title": "Questions, answered"
-      },
-      "cta": {
-        "title": "Ready when you are",
-        "subtitle": "Call, WhatsApp or send a message. We usually reply within an hour on working days.",
-        "primary": { "label": "Contact us", "href": "/contact" },
-        "secondary": { "label": "View services", "href": "/services" }
+      "header": {
+        "title": "Collections by Occasion",
+        "subtitle": "Thoughtfully curated Indian weaves for every ceremony, festival, and everyday celebration."
       }
+    },
+    "product": {
+      "seo": {
+        "title": "Saree Details",
+        "description": "Explore weave details, zari craftsmanship, variant options, and care instructions."
+      }
+    },
+    "checkout": {
+      "seo": {
+        "title": "Checkout",
+        "description": "Complete your saree order with UPI, Card, or Cash on Delivery."
+      },
+      "header": {
+        "title": "Express Checkout",
+        "subtitle": "Insured pan-India dispatch within 24 hours from our Jaipur showroom."
+      }
+    },
+    "orderSuccess": {
+      "seo": {
+        "title": "Order Confirmed",
+        "description": "Thank you for your order with Kaveri Heritage Silks."
+      },
+      "eyebrow": "Shubh Aarambh · Order Placed",
+      "title": "Thank You! Your Saree Order is Confirmed",
+      "message": "Our Jaipur weavers' desk is preparing your saree with a Silk Mark tag and breathable muslin keepsake wrap. (Demo checkout — no real payment was charged.)",
+      "orderPrefix": "KHS",
+      "referenceLabel": "Order Reference",
+      "paymentLabel": "Payment Method",
+      "primaryCta": { "label": "Continue Shopping", "href": "/shop" },
+      "secondaryCta": { "label": "Back to Home", "href": "/" }
+    },
+    "wishlist": {
+      "seo": {
+        "title": "Your Saved Wishlist",
+        "description": "Review your shortlisted sarees and move favourites to your shopping bag."
+      },
+      "header": {
+        "title": "Your Saved Wishlist",
+        "subtitle": "Shortlisted heirloom sarees saved in your browser for easy comparison."
+      },
+      "emptyTitle": "Your wishlist is waiting for its first drape",
+      "emptyMessage": "Tap the heart icon on any saree to save it here for bridal or festive comparison.",
+      "emptyCta": { "label": "Explore Sarees", "href": "/shop" }
+    },
+    "search": {
+      "seo": {
+        "title": "Search Sarees & Weaves",
+        "description": "Search Kanjeevaram, Banarasi, Paithani, Chanderi, Bandhani, and bridal sarees."
+      },
+      "header": {
+        "title": "Search the Collection",
+        "subtitle": "Search by weave, fabric, colour, occasion, or SKU code."
+      },
+      "placeholder": "Search Kanjeevaram, Banarasi, Bridal, Crimson...",
+      "emptyTitle": "No matching sarees found",
+      "emptyMessage": "Try searching for Kanjeevaram, Banarasi, Chanderi, Paithani, or browse all collections.",
+      "suggestions": ["Kanjeevaram", "Banarasi", "Bridal", "Bandhani", "Chanderi", "Paithani"]
     },
     "about": {
       "seo": {
-        "title": "About us",
-        "description": "Meet the team behind Sample Business and learn how we work."
+        "title": "Our Heritage & Craft",
+        "description": "Founded in 1984 in Jaipur, Kaveri Heritage Silks partners directly with 180+ master weaver families across India."
       },
       "header": {
-        "title": "About Sample Business",
-        "subtitle": "A small, local team that cares about doing the job properly."
+        "title": "Forty Years of Handloom Heritage",
+        "subtitle": "Rooted in Johari Bazaar, Jaipur, sustaining master weaving clusters from Kanchipuram to Varanasi."
       },
       "story": {
-        "title": "Our story",
+        "title": "Born in Jaipur's Historic Textile Quarter",
         "paragraphs": [
-          "We started in 2015 with one simple promise: turn up on time, explain things clearly and charge a fair price.",
-          "Today our team serves hundreds of homes and businesses across Pune, and most of our new customers come from word of mouth."
+          "Kaveri Heritage Silks began in 1984 as a family-run saree room in Johari Bazaar, founded on a simple promise: to bring authentic, unblended handloom silks directly from India's master weavers to discerning families.",
+          "Over four decades, our curators have built multi-generational bonds with korvai weavers in Kanchipuram, kadhua brocade artisans in Varanasi, tapestry specialists in Yeola, and bandhej families in Bhuj."
         ],
         "image": {
-          "src": "/images/placeholder-about.webp",
-          "alt": "Our team in the office",
-          "width": 1200,
-          "height": 900
+          "src": "/images/artisan-workshop.webp",
+          "alt": "Master weaver working at a handloom inside an artisan workshop",
+          "width": 1400,
+          "height": 960
         }
       },
       "values": {
-        "eyebrow": "How we work",
-        "title": "What you can expect",
+        "eyebrow": "Our Principles",
+        "title": "What Defines a Kaveri Drape",
         "items": [
-          { "icon": "clock", "title": "On time", "description": "We confirm a time slot and keep it." },
-          { "icon": "shield-check", "title": "Honest pricing", "description": "Clear quotes before any work starts." },
-          { "icon": "smile", "title": "Friendly team", "description": "Trained, verified and polite staff." }
+          {
+            "icon": "award",
+            "title": "Silk Mark Purity",
+            "description": "Every pure silk saree is independently tested and carries an official Silk Mark India tag."
+          },
+          {
+            "icon": "hand-heart",
+            "title": "Artisan-First Pricing",
+            "description": "Direct loom partnerships ensure fair remuneration and preserve rare pit-loom techniques."
+          },
+          {
+            "icon": "sparkles",
+            "title": "Heirloom Finishing",
+            "description": "Complimentary fall, pico, and hand-twisted pallu tassels prepared by our in-house tailors."
+          }
         ]
       },
-      "team": {
-        "eyebrow": "Team",
-        "title": "The people you will meet"
-      },
-      "stats": {
-        "title": "In numbers"
-      }
-    },
-    "services": {
-      "seo": {
-        "title": "Services",
-        "description": "Explore the services offered by Sample Business in Pune."
-      },
-      "header": {
-        "title": "Our services",
-        "subtitle": "Everything we offer, with clear pricing and no surprises."
-      },
-      "detail": {
-        "featuresTitle": "What is included",
-        "ctaTitle": "Interested in this service?",
-        "ctaSubtitle": "Call or WhatsApp us and we will help you book a convenient slot."
-      }
-    },
-    "gallery": {
-      "seo": {
-        "title": "Gallery",
-        "description": "Photos of our recent work and our workplace."
-      },
-      "header": {
-        "title": "Gallery",
-        "subtitle": "A look at our recent work."
-      }
+      "sections": ["trustBadges", "stats", "team", "reviews", "cta"]
     },
     "faq": {
       "seo": {
-        "title": "Frequently asked questions",
-        "description": "Answers to common questions about our services, pricing and bookings."
+        "title": "Frequently Asked Questions",
+        "description": "Answers on Silk Mark certification, fall and pico finishing, delivery, COD, and 7-day returns."
       },
       "header": {
-        "title": "Frequently asked questions",
-        "subtitle": "Cannot find your answer? Call or WhatsApp us."
+        "title": "Frequently Asked Questions",
+        "subtitle": "Everything you need to know about silk authenticity, draping, delivery, and care."
       }
     },
     "contact": {
       "seo": {
-        "title": "Contact us",
-        "description": "Call, WhatsApp, email or visit Sample Business in Pune."
+        "title": "Contact & Showroom",
+        "description": "Visit our Jaipur flagship showroom in Johari Bazaar or book a video styling call."
       },
       "header": {
-        "title": "Contact us",
-        "subtitle": "We usually reply within an hour on working days."
+        "title": "Visit Our Jaipur Showroom",
+        "subtitle": "Drop in at Johari Bazaar or message us for bridal trousseau appointments and video previews."
       },
       "form": {
-        "title": "Send us a message",
-        "subtitle": "Share a few details and we will get back to you."
+        "eyebrow": "Write to Us",
+        "title": "Send a Styling or Order Enquiry"
       },
       "info": {
-        "title": "Reach us directly"
+        "eyebrow": "Flagship Haveli",
+        "title": "Store Address & Hours"
       },
       "map": {
-        "title": "Find us"
+        "eyebrow": "Directions",
+        "title": "Find Us in Johari Bazaar, Jaipur"
       }
     }
   },
@@ -258,23 +387,22 @@
     "closeMenu": "Close menu",
     "close": "Close",
     "breadcrumb": "Breadcrumb",
-    "menuTitle": "Menu",
-    "toggleTheme": "Toggle dark mode",
-    "callNow": "Call now",
-    "whatsapp": "WhatsApp",
-    "whatsappAria": "Chat with us on WhatsApp",
-    "email": "Email us",
-    "getDirections": "Get directions",
-    "learnMore": "Learn more",
-    "viewAll": "View all",
-    "backToServices": "All services",
+    "menuTitle": "Navigation",
+    "toggleTheme": "Toggle colour mode",
+    "callNow": "Call Showroom",
+    "whatsapp": "WhatsApp Stylist",
+    "whatsappAria": "Chat with our saree stylist on WhatsApp",
+    "email": "Email Us",
+    "getDirections": "Get Directions",
+    "learnMore": "Explore",
+    "viewAll": "View All",
     "sampleBadge": "Sample",
     "externalLinkSuffix": "(opens in a new tab)",
     "contactInfo": {
       "phone": "Phone",
       "email": "Email",
-      "address": "Address",
-      "hours": "Opening hours",
+      "address": "Showroom",
+      "hours": "Opening Hours",
       "closed": "Closed"
     },
     "days": {
@@ -287,54 +415,54 @@
       "Su": "Sunday"
     },
     "map": {
-      "load": "Show map",
-      "note": "The map is loaded from Google Maps only when you click.",
-      "iframeTitle": "Map showing our location"
+      "load": "Load Interactive Map",
+      "note": "Loads Google Maps on click to keep your browsing fast and private.",
+      "iframeTitle": "Kaveri Heritage Silks Jaipur showroom location map"
     },
     "video": {
       "play": "Play video"
     },
     "cookie": {
-      "message": "We use only essential cookies and local storage to run this site. Embedded maps and videos load only when you click them.",
-      "accept": "OK",
-      "decline": "Dismiss",
-      "policyLink": "Privacy policy"
+      "message": "We use essential browser storage for your cart and wishlist.",
+      "accept": "Accept",
+      "decline": "Decline",
+      "policyLink": "Privacy Policy"
     },
     "form": {
       "labels": {
-        "name": "Your name",
-        "phone": "Phone number",
-        "email": "Email",
-        "service": "Service",
-        "message": "How can we help?",
-        "consent": "I agree to be contacted about my enquiry and accept the privacy policy."
+        "name": "Full Name",
+        "phone": "Mobile Number",
+        "email": "Email Address",
+        "service": "Enquiry Type",
+        "message": "Message",
+        "consent": "I agree to be contacted regarding my enquiry."
       },
       "placeholders": {
-        "name": "Full name",
+        "name": "Aarohi Sharma",
         "phone": "+91 98765 43210",
         "email": "you@example.com",
-        "message": "Tell us a little about what you need"
+        "message": "Tell us about the occasion, preferred weave, or saree SKU..."
       },
       "optional": "optional",
-      "selectService": "Not sure yet",
-      "submit": "Send message",
-      "submitting": "Sending…",
-      "successTitle": "Thank you!",
-      "successMessage": "Your message has been received. We will get back to you shortly.",
-      "errorMessage": "Something went wrong. Please try again, or call or WhatsApp us.",
+      "selectService": "Select enquiry type",
+      "submit": "Send Enquiry",
+      "submitting": "Sending...",
+      "successTitle": "Enquiry Received",
+      "successMessage": "Dhanyawad! Our Jaipur stylist will respond within 2 business hours.",
+      "errorMessage": "Something went wrong. Please call or WhatsApp us directly.",
       "errors": {
         "required": "This field is required.",
         "invalidEmail": "Please enter a valid email address.",
         "invalidPhone": "Please enter a valid phone number.",
-        "tooShort": "This is too short.",
-        "tooLong": "This is too long.",
-        "consent": "Please accept to continue."
+        "tooShort": "Please enter a bit more detail.",
+        "tooLong": "This text is too long.",
+        "consent": "Please accept before submitting."
       }
     },
     "footer": {
-      "contact": "Contact",
-      "legal": "Legal",
-      "followUs": "Follow us",
+      "contact": "Showroom & Contact",
+      "legal": "Policies",
+      "followUs": "Follow Us",
       "gstin": "GSTIN"
     },
     "legal": {
@@ -342,9 +470,118 @@
     },
     "notFound": {
       "code": "404",
-      "title": "Page not found",
-      "message": "The page you are looking for does not exist or has moved.",
-      "cta": "Back to home"
+      "title": "Page Not Found",
+      "message": "This saree or page may have moved. Browse our curated collections below.",
+      "cta": "Return Home"
+    },
+    "store": {
+      "locale": "en-IN",
+      "currency": "INR",
+      "freeShippingThreshold": 4999,
+      "standardShippingFee": 199,
+      "expressShippingFee": 349,
+      "addToCart": "Add to Bag",
+      "addedToCart": "Added to Bag",
+      "buyNow": "Buy Now",
+      "quickView": "Quick View",
+      "viewDetails": "View Full Details",
+      "outOfStock": "Sold Out",
+      "inStock": "In Stock · Ready to Ship",
+      "savePercentLabel": "% OFF",
+      "askWhatsapp": "Ask About This Saree",
+      "whatsappProductTemplate": "Namaste {{business}}, I would like to enquire about {{title}}{{variant}} (SKU: {{sku}}, {{price}}).",
+      "sizeChartButton": "Saree & Blouse Size Guide",
+      "wishlistAdd": "Save to Wishlist",
+      "wishlistRemove": "Remove from Wishlist",
+      "wishlistLabel": "Wishlist",
+      "searchLabel": "Search",
+      "cartLabel": "Shopping Bag",
+      "selectVariant": "Select Colour & Finishing",
+      "blouseIncludedLabel": "Blouse Piece",
+      "lengthLabel": "Dimensions",
+      "fabricLabel": "Fabric",
+      "weaveLabel": "Weave",
+      "occasionLabel": "Occasion",
+      "careLabel": "Wash & Care",
+      "skuLabel": "SKU",
+      "highlightsTitle": "Craftsmanship Highlights",
+      "relatedTitle": "You May Also Cherish",
+      "zoomHint": "Hover or tap image to zoom",
+      "filters": {
+        "title": "Filter Sarees",
+        "allCollections": "All Occasions",
+        "allFabrics": "All Fabrics",
+        "allOccasions": "All Occasions",
+        "priceRange": "Price Range",
+        "allPrices": "All Budgets",
+        "under5k": "Under ₹5,000",
+        "mid5kTo15k": "₹5,000 – ₹15,000",
+        "above15k": "₹15,000 & Above",
+        "inStockOnly": "In Stock Only",
+        "clearAll": "Reset Filters",
+        "sortLabel": "Sort By",
+        "sortFeatured": "Featured",
+        "sortPriceAsc": "Price: Low to High",
+        "sortPriceDesc": "Price: High to Low",
+        "sortRating": "Highest Rated",
+        "showingCount": "Showing {count} sarees",
+        "emptyTitle": "No sarees match these filters",
+        "emptyMessage": "Try clearing one or more filters to explore our full handloom archive.",
+        "prevPage": "Previous",
+        "nextPage": "Next"
+      },
+      "cart": {
+        "title": "Your Shopping Bag",
+        "emptyTitle": "Your bag is empty",
+        "emptyMessage": "Add a handwoven saree from our bridal or festive collections to begin.",
+        "shopCta": "Explore Sarees",
+        "remove": "Remove",
+        "quantity": "Qty",
+        "subtotal": "Subtotal",
+        "discount": "Coupon Discount",
+        "shipping": "Insured Shipping",
+        "freeLabel": "FREE",
+        "total": "Total",
+        "freeShippingNote": "Complimentary insured pan-India shipping on orders ₹4,999+",
+        "couponLabel": "Promo Code",
+        "couponPlaceholder": "Try UTSAV10 or HANDLOOM5",
+        "applyCoupon": "Apply",
+        "removeCoupon": "Remove",
+        "couponHint": "Available demo codes: UTSAV10, SHUBH1500, HANDLOOM5",
+        "couponApplied": "Coupon applied!",
+        "couponInvalid": "Invalid or expired coupon code.",
+        "couponMinOrder": "Minimum order amount not met for this coupon.",
+        "proceedCheckout": "Proceed to Checkout",
+        "continueShopping": "Continue Shopping"
+      },
+      "checkout": {
+        "addressTitle": "1. Delivery Address",
+        "fullName": "Full Name",
+        "phone": "Mobile Number",
+        "email": "Email Address",
+        "street": "House / Flat / Street Address",
+        "city": "City",
+        "state": "State",
+        "pincode": "PIN Code",
+        "deliveryTitle": "2. Delivery Method",
+        "standardLabel": "Standard Insured Courier (3–5 Days)",
+        "standardEta": "Free above ₹4,999",
+        "expressLabel": "Express Air Dispatch (1–2 Days)",
+        "expressEta": "Priority handling",
+        "pickupLabel": "Jaipur Showroom Pickup (Johari Bazaar)",
+        "pickupEta": "Ready in 4 hours",
+        "paymentTitle": "3. Payment Method (Demo UI)",
+        "upiLabel": "UPI / GPay / PhonePe / QR",
+        "upiNote": "Instant mock confirmation",
+        "cardLabel": "Credit / Debit Card / RuPay",
+        "cardNote": "No real card details collected",
+        "codLabel": "Cash on Delivery (COD)",
+        "codNote": "Pay on doorstep delivery",
+        "summaryTitle": "Order Summary",
+        "placeOrder": "Place Order",
+        "processing": "Confirming Order...",
+        "demoNotice": "UI-only demo checkout: no real payment is processed."
+      }
     }
   }
 }

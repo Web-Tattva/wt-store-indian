@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 
 import { getSite } from "@/lib/data";
 import { OG_IMAGE_SIZE } from "@/lib/seo/og";
-import { tokens } from "@/theme/tokens";
+import { resolveTokens } from "@/theme/tokens";
 
 // Prerendered at build time to out/og.png (a real .png file, so every static host
 // serves it as image/png). Referenced by every page via src/lib/seo/metadata.ts.
@@ -15,6 +15,7 @@ export const dynamic = "force-static";
  */
 export async function GET() {
   const site = await getSite();
+  const og = resolveTokens(site.theme.colorPreset).og;
   return new ImageResponse(
     (
       <div
@@ -25,8 +26,8 @@ export async function GET() {
           flexDirection: "column",
           justifyContent: "space-between",
           padding: 72,
-          background: `linear-gradient(135deg, ${tokens.og.from} 0%, ${tokens.og.to} 100%)`,
-          color: tokens.og.text,
+          background: `linear-gradient(135deg, ${og.from} 0%, ${og.to} 100%)`,
+          color: og.text,
           fontFamily: "sans-serif",
         }}
       >

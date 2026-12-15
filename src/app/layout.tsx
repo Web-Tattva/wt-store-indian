@@ -11,8 +11,11 @@ import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
 import { MotionProvider } from "@/components/motion/motion-provider";
 import { SmoothScrollProvider } from "@/components/motion/smooth-scroll-provider";
+import { CartDrawer } from "@/components/store/cart-drawer";
+import { QuickViewModal } from "@/components/store/quick-view-modal";
+import { StoreProvider } from "@/components/store/store-provider";
 import { ThemeScript } from "@/components/theme/theme-script";
-import { getLegalPages, getSite } from "@/lib/data";
+import { getCoupons, getLegalPages, getSite } from "@/lib/data";
 import { localBusinessJsonLd, websiteJsonLd } from "@/lib/seo/json-ld";
 import { rootMetadata } from "@/lib/seo/metadata";
 import { OG_IMAGE_PATH } from "@/lib/seo/og";
@@ -26,7 +29,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {
-  const [site, legalPages] = await Promise.all([getSite(), getLegalPages()]);
+  const [site, legalPages, coupons] = await Promise.all([getSite(), getLegalPages(), getCoupons()]);
   const { ui, features } = site;
   const callBar = features.mobileCallBar;
   const privacyPage = legalPages.find((page) => page.key === "privacy");
@@ -37,7 +40,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
     <html lang={site.locale} className={fontVariables} suppressHydrationWarning>
       <head>
         <ThemeScript site={site} />
-        <style dangerouslySetInnerHTML={{ __html: tokensToCss() }} />
+        <style dangerouslySetInnerHTML={{ __html: tokensToCss(site.theme.colorPreset) }} />
         <noscript>
           <style>{"[data-reveal]{opacity:1!important;transform:none!important}"}</style>
         </noscript>
@@ -56,11 +59,23 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
         </a>
 
         <MotionProvider lite={features.lite}>
-          <Header site={site} />
-          <main id="main" className="flex-1">
-            {children}
-          </main>
-          <Footer site={site} legalPages={legalPages} />
+          <StoreProvider
+            storeUi={ui.store}
+            coupons={coupons}
+            storeContact={{
+              businessName: site.business.name,
+              phone: site.contact.phone,
+              whatsapp: site.contact.whatsapp,
+            }}
+          >
+            <Header site={site} />
+            <main id="main" className="flex-1">
+              {children}
+            </main>
+            <Footer site={site} legalPages={legalPages} />
+            <CartDrawer />
+            <QuickViewModal />
+          </StoreProvider>
         </MotionProvider>
 
         {features.whatsappButton ? (

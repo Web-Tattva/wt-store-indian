@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "bridal-wedding",
+    "title": "Bridal & Wedding",
+    "subtitle": "Pure zari Kanjeevarams and Banarasi heirlooms for muhurtham and pheras",
+    "occasionTag": "Muhurtham & Pheras",
+    "description": "Handwoven in Kanchipuram and Varanasi with tested gold zari, temple borders, and rich bridal pallus crafted for wedding rituals.",
+    "image": {
+      "src": "/images/products/kanjeevaram-crimson.webp",
+      "alt": "Crimson Kanjeevaram bridal silk saree with antique gold zari border",
+      "width": 800,
+      "height": 1067
+    },
+    "featured": true
+  },
+  {
+    "slug": "festive-puja",
+    "title": "Festive & Puja",
+    "subtitle": "Vibrant saffron, marigold, and auspicious Bandhani & Paithani weaves",
+    "occasionTag": "Diwali, Navratri & Puja",
+    "description": "Auspicious jewel tones, gota patti accents, and lightweight silk drapes made for family pujas, Diwali evenings, and haldi ceremonies.",
+    "image": {
+      "src": "/images/products/bandhani-saffron.webp",
+      "alt": "Saffron and maroon Bandhani silk saree for festive occasions",
+      "width": 800,
+      "height": 1067
+    },
+    "featured": true
+  },
+  {
+    "slug": "kanjeevaram-heritage",
+    "title": "Kanjeevaram Heritage",
+    "subtitle": "Three-ply mulberry silk with korvai temple borders from master looms",
+    "occasionTag": "Heirloom Silks",
+    "description": "Authentic korvai and petni Kanjeevaram weaves featuring classic rudraksham, mayilchakram, and temple spire motifs.",
+    "image": {
+      "src": "/images/kanchipuram-detail.webp",
+      "alt": "Close-up of traditional Kanchipuram silk weave and intricate zari border",
+      "width": 1400,
+      "height": 821
+    },
+    "featured": true
+  },
+  {
+    "slug": "banarasi-brocade",
+    "title": "Banarasi Brocade",
+    "subtitle": "Katan silk and kadhua floral jaal woven on pit looms in Varanasi",
+    "occasionTag": "Sangeet & Reception",
+    "description": "Lustrous katan silk sarees with meenakari highlights and shikargah or Jangla brocade, ideal for evening receptions and sangeet nights.",
+    "image": {
+      "src": "/images/products/banarasi-royal.webp",
+      "alt": "Royal blue Banarasi katan silk saree with gold brocade motifs",
+      "width": 800,
+      "height": 1067
+    },
+    "featured": true
+  },
+  {
+    "slug": "handloom-daily",
+    "title": "Handloom & Everyday",
+    "subtitle": "Breathable Chanderi, Tussar, and Mulberry cotton-silks for effortless grace",
+    "occasionTag": "Work & Daywear",
+    "description": "Featherlight handloom sarees with subtle zari selvages and jamdani buttis designed for all-day comfort at work or intimate gatherings.",
+    "image": {
+      "src": "/images/products/chanderi-ivory.webp",
+      "alt": "Ivory Chanderi handloom silk-cotton saree with delicate zari buttis",
+      "width": 800,
+      "height": 1067
+    },
+    "featured": false
+  },
+  {
+    "slug": "party-reception",
+    "title": "Party & Reception",
+    "subtitle": "Jewel-toned Paithani and Patola statement drapes with rich pallus",
+    "occasionTag": "Evening & Cocktail",
+    "description": "Statement weaves in emerald, royal plum, and peacock hues with luminous pallus that transition effortlessly from evening receptions to milestone celebrations.",
+    "image": {
+      "src": "/images/products/paithani-emerald.webp",
+      "alt": "Emerald green Paithani silk saree with peacock motif pallu",
+      "width": 800,
+      "height": 1067
+    },
+    "featured": false
+  }
+]

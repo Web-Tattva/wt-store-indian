@@ -1,4 +1,4 @@
-import type { Day, Faq, Service, Site } from "@/lib/schema";
+import type { Day, Faq, Product, Site } from "@/lib/schema";
 import { absoluteUrl } from "@/lib/site-utils";
 
 import { CATEGORY_SCHEMA_TYPES } from "./categories";
@@ -93,15 +93,22 @@ export function breadcrumbJsonLd(site: Site, items: { name: string; path: string
   };
 }
 
-export function serviceJsonLd(site: Site, service: Service): JsonLdObject {
+export function productJsonLd(site: Site, product: Product): JsonLdObject {
   return {
     "@context": "https://schema.org",
-    "@type": "Service",
-    name: service.title,
-    description: service.summary,
-    url: absoluteUrl(site, `/services/${service.slug}`),
-    provider: { "@id": businessId(site) },
-    areaServed: { "@type": "City", name: site.contact.address.city },
+    "@type": "Product",
+    name: product.title,
+    description: product.subtitle,
+    sku: product.sku,
+    url: absoluteUrl(site, `/products/${product.slug}`),
+    image: product.images.map((img) => new URL(img.src, `${site.url}/`).toString()),
+    brand: { "@type": "Brand", name: site.business.name },
+    offers: {
+      "@type": "Offer",
+      priceCurrency: site.ui.store.currency,
+      price: product.price,
+      availability: product.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
+    },
   };
 }
 

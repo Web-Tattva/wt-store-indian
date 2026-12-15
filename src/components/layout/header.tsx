@@ -3,6 +3,7 @@ import { ThemeToggle } from "@/components/theme/theme-toggle";
 import type { Site } from "@/lib/schema";
 import { telHref } from "@/lib/site-utils";
 
+import { HeaderStoreActions } from "./header-store-actions";
 import { MobileMenu } from "./mobile-menu";
 import { NavLinks } from "./nav-links";
 import { SiteLogo } from "./site-logo";
@@ -19,6 +20,7 @@ export function Header({ site }: { site: Site }) {
         </nav>
 
         <div className="flex items-center gap-1">
+          <HeaderStoreActions />
           {site.features.themeToggle ? <ThemeToggle label={ui.toggleTheme} /> : null}
           <Button asChild className="ml-2 hidden h-10 lg:inline-flex">
             <SmartLink href={nav.cta.href} externalLabel={ui.externalLinkSuffix}>

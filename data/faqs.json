@@ -1,7 +1,22 @@
 [
-  { "question": "Which areas do you serve?", "answer": "We serve all of Pune and nearby areas. Message us your location and we will confirm availability." },
-  { "question": "How do I book?", "answer": "Call us, send a WhatsApp message or use the contact form. We will confirm a time slot that suits you." },
-  { "question": "How much does it cost?", "answer": "Prices depend on the service. You always get a clear quote before any work starts, with no hidden charges." },
-  { "question": "Which payment methods do you accept?", "answer": "We accept UPI, cards, bank transfer and cash." },
-  { "question": "Can I reschedule?", "answer": "Yes. Let us know at least a few hours in advance and we will find a new slot." }
+  {
+    "question": "Are all pure silk sarees Silk Mark certified?",
+    "answer": "Yes. Every pure mulberry, katan, tussar, and Paithani silk saree ships with an official Silk Mark India hologram tag and weave origin card."
+  },
+  {
+    "question": "Do sarees come with a matching blouse piece and fall & pico?",
+    "answer": "Every saree includes an unstitched 0.80–0.90 m matching or contrast blouse piece. You can select complimentary fall & pico finishing in the variant picker or ask our team on WhatsApp."
+  },
+  {
+    "question": "How long does delivery take across India?",
+    "answer": "Ready-to-ship sarees dispatch within 24 hours from Jaipur and arrive in 3–5 business days via insured courier. Express air delivery (1–2 days) is available at checkout."
+  },
+  {
+    "question": "What is your return and exchange policy?",
+    "answer": "Unworn sarees with intact Silk Mark and store tags can be returned or exchanged within 7 days of delivery. Custom fall-and-pico or tailored sarees are eligible for exchange on manufacturing defects."
+  },
+  {
+    "question": "Is Cash on Delivery (COD) available?",
+    "answer": "Yes, Cash on Delivery is available across 18,000+ Indian pincodes for orders up to ₹25,000, alongside UPI, RuPay, cards, and netbanking."
+  }
 ]

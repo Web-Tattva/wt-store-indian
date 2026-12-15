@@ -1,0 +1,27 @@
+[
+  {
+    "code": "UTSAV10",
+    "type": "percent",
+    "value": 10,
+    "minOrder": 5000,
+    "maxDiscount": 3000,
+    "description": "10% festive savings on orders above ₹5,000 (up to ₹3,000)",
+    "active": true
+  },
+  {
+    "code": "SHUBH1500",
+    "type": "flat",
+    "value": 1500,
+    "minOrder": 15000,
+    "description": "Flat ₹1,500 off bridal & heirloom orders above ₹15,000",
+    "active": true
+  },
+  {
+    "code": "HANDLOOM5",
+    "type": "percent",
+    "value": 5,
+    "minOrder": 0,
+    "description": "5% appreciation discount on every handloom weave",
+    "active": true
+  }
+]

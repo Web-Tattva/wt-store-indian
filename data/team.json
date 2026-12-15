@@ -1,5 +1,38 @@
 [
-  { "name": "Asha Patil", "role": "Founder", "bio": "Started the business in 2015 and still leads every new project.", "sample": true },
-  { "name": "Rahul Deshmukh", "role": "Operations lead", "bio": "Makes sure every visit happens on time and to standard.", "sample": true },
-  { "name": "Neha Kulkarni", "role": "Customer care", "bio": "Your first point of contact for bookings and questions.", "sample": true }
+  {
+    "name": "Meenakshi Rathore",
+    "role": "Founder & Textile Curator",
+    "bio": "Leads loom partnerships across Kanchipuram, Varanasi, and Yeola since 1984.",
+    "image": {
+      "src": "/images/textile-craft.webp",
+      "alt": "Handwoven Indian silk textile curation",
+      "width": 1400,
+      "height": 933
+    },
+    "sample": true
+  },
+  {
+    "name": "Raghavendra Rao",
+    "role": "Master Zari & Silk Authenticator",
+    "bio": "Oversees Silk Mark testing, korvai border quality, and loom-to-showroom grading.",
+    "image": {
+      "src": "/images/handloom-loom.webp",
+      "alt": "Master weaver inspecting silk warp threads on wooden loom",
+      "width": 1400,
+      "height": 933
+    },
+    "sample": true
+  },
+  {
+    "name": "Ananya Sharma",
+    "role": "Bridal Trousseau Stylist",
+    "bio": "Helps brides and families coordinate muhurtham, sangeet, and gifting trousseaus.",
+    "image": {
+      "src": "/images/artisan-workshop.webp",
+      "alt": "Artisan weaving traditional silk saree in workshop",
+      "width": 1400,
+      "height": 960
+    },
+    "sample": true
+  }
 ]

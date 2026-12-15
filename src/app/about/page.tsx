@@ -1,80 +1,72 @@
 import type { Metadata } from "next";
 
-import { JsonLd } from "@/components/features/json-ld";
-import { Reveal } from "@/components/motion/reveal";
-import { Heading, Image, Section, SectionHeading } from "@/components/primitives";
+import { Card, Grid, Icon, Image, Section, SectionHeading } from "@/components/primitives";
 import { PageHeader } from "@/components/sections/page-header";
-import { StatsBand } from "@/components/sections/stats-band";
-import { TeamGrid } from "@/components/sections/team-grid";
-import { ValuesGrid } from "@/components/sections/values-grid";
-import { getSite, getStats, getTeam } from "@/lib/data";
-import { breadcrumbJsonLd } from "@/lib/seo/json-ld";
+import { SectionList, sharedSections } from "@/components/sections/registry";
+import { getPage, getSite } from "@/lib/data";
 import { pageMetadata } from "@/lib/seo/metadata";
 
-const PATH = "/about";
-
 export async function generateMetadata(): Promise<Metadata> {
-  const site = await getSite();
-  const { seo } = site.pages.about;
-  return pageMetadata(site, { title: seo.title, description: seo.description, path: PATH });
+  const [site, page] = await Promise.all([getSite(), getPage("about")]);
+  return pageMetadata(site, {
+    title: page.seo.title,
+    description: page.seo.description,
+    path: "/about",
+  });
 }
 
 export default async function AboutPage() {
-  const [site, team, stats] = await Promise.all([getSite(), getTeam(), getStats()]);
-  const { ui } = site;
-  const page = site.pages.about;
-  const crumbs = [
-    { name: ui.home, path: "/" },
-    { name: page.header.title, path: PATH },
-  ];
+  const [site, page, shared] = await Promise.all([getSite(), getPage("about"), sharedSections()]);
 
   return (
     <>
-      <PageHeader {...page.header} breadcrumbs={crumbs} breadcrumbLabel={ui.breadcrumb} />
+      <PageHeader
+        title={page.header.title}
+        subtitle={page.header.subtitle}
+        breadcrumbs={[{ name: site.ui.home, path: "/" }, { name: page.header.title, path: "/about" }]}
+        breadcrumbLabel={site.ui.breadcrumb}
+      />
 
-      <Section aria-labelledby="about-story">
-        <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
-          <Reveal className="flex flex-col gap-4">
-            <Heading id="about-story">{page.story.title}</Heading>
-            {page.story.paragraphs.map((p) => (
-              <p key={p} className="text-lg text-muted-foreground">
-                {p}
-              </p>
-            ))}
-          </Reveal>
+      <Section>
+        <div className="grid items-center gap-10 lg:grid-cols-2">
+          <div className="space-y-4">
+            <h2 className="font-heading text-3xl font-bold">{page.story.title}</h2>
+            <div className="space-y-3 leading-relaxed text-muted-foreground">
+              {page.story.paragraphs.map((p) => (
+                <p key={p}>{p}</p>
+              ))}
+            </div>
+          </div>
           {page.story.image ? (
-            <Reveal delay={0.1}>
-              <Image
-                image={page.story.image}
-                sizes="(min-width: 1024px) 50vw, 100vw"
-                className="h-auto w-full rounded-2xl border shadow-md"
-              />
-            </Reveal>
+            <div className="overflow-hidden rounded-2xl border shadow-md">
+              <Image image={page.story.image} sizes="(max-width: 1024px) 100vw, 50vw" className="aspect-[4/3] w-full object-cover" />
+            </div>
           ) : null}
         </div>
       </Section>
 
-      {page.values.items.length > 0 ? (
-        <Section tone="surface" aria-labelledby="about-values">
-          <SectionHeading id="about-values" eyebrow={page.values.eyebrow} title={page.values.title} subtitle={page.values.subtitle} />
-          <ValuesGrid items={page.values.items} />
-        </Section>
-      ) : null}
+      <Section tone="surface">
+        <SectionHeading
+          eyebrow={page.values.eyebrow}
+          title={page.values.title}
+          subtitle={page.values.subtitle}
+          align="center"
+          className="mb-10"
+        />
+        <Grid cols={3}>
+          {page.values.items.map((item) => (
+            <Card key={item.title} className="gap-3 p-6">
+              <span className="flex size-11 items-center justify-center rounded-xl bg-accent text-primary">
+                <Icon name={item.icon} className="size-5" />
+              </span>
+              <h3 className="font-heading text-lg font-semibold">{item.title}</h3>
+              <p className="text-sm text-muted-foreground">{item.description}</p>
+            </Card>
+          ))}
+        </Grid>
+      </Section>
 
-      {stats.length > 0 ? (
-        <Section tone="primary" size="sm">
-          <StatsBand stats={stats} title={page.stats.title} />
-        </Section>
-      ) : null}
-
-      {team.length > 0 ? (
-        <Section aria-labelledby="about-team">
-          <SectionHeading id="about-team" {...page.team} />
-          <TeamGrid team={team} sampleLabel={ui.sampleBadge} />
-        </Section>
-      ) : null}
-
-      <JsonLd data={breadcrumbJsonLd(site, crumbs)} />
+      <SectionList order={page.sections} sections={shared} />
     </>
   );
 }

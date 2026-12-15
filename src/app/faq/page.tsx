@@ -1,37 +1,46 @@
 import type { Metadata } from "next";
 
-import { JsonLd } from "@/components/features/json-ld";
 import { Section } from "@/components/primitives";
+import { CtaBand } from "@/components/sections/cta-band";
 import { FaqList } from "@/components/sections/faq-list";
 import { PageHeader } from "@/components/sections/page-header";
-import { getFaqs, getSite } from "@/lib/data";
-import { breadcrumbJsonLd, faqJsonLd } from "@/lib/seo/json-ld";
+import { getFaqs, getPage, getSite } from "@/lib/data";
 import { pageMetadata } from "@/lib/seo/metadata";
 
-const PATH = "/faq";
-
 export async function generateMetadata(): Promise<Metadata> {
-  const site = await getSite();
-  const { seo } = site.pages.faq;
-  return pageMetadata(site, { title: seo.title, description: seo.description, path: PATH });
+  const [site, page] = await Promise.all([getSite(), getPage("faq")]);
+  return pageMetadata(site, {
+    title: page.seo.title,
+    description: page.seo.description,
+    path: "/faq",
+  });
 }
 
 export default async function FaqPage() {
-  const [site, faqs] = await Promise.all([getSite(), getFaqs()]);
-  const { ui } = site;
-  const page = site.pages.faq;
-  const crumbs = [
-    { name: ui.home, path: "/" },
-    { name: page.header.title, path: PATH },
-  ];
+  const [site, page, faqs] = await Promise.all([getSite(), getPage("faq"), getFaqs()]);
 
   return (
     <>
-      <PageHeader {...page.header} breadcrumbs={crumbs} breadcrumbLabel={ui.breadcrumb} />
+      <PageHeader
+        title={page.header.title}
+        subtitle={page.header.subtitle}
+        breadcrumbs={[{ name: site.ui.home, path: "/" }, { name: page.header.title, path: "/faq" }]}
+        breadcrumbLabel={site.ui.breadcrumb}
+      />
+
       <Section>
         <FaqList faqs={faqs} headingLevel={2} />
       </Section>
-      <JsonLd data={faqs.length > 0 ? [faqJsonLd(faqs), breadcrumbJsonLd(site, crumbs)] : breadcrumbJsonLd(site, crumbs)} />
+
+      <Section tone="surface" size="sm">
+        <CtaBand
+          title={site.blocks.cta.title}
+          subtitle={site.blocks.cta.subtitle}
+          primary={site.blocks.cta.primary}
+          secondary={site.blocks.cta.secondary}
+          externalLabel={site.ui.externalLinkSuffix}
+        />
+      </Section>
     </>
   );
 }

@@ -1,98 +1,32 @@
-# wt-base
+# wt-store-indian
 
-The base starter for every Web Tattva website. Foundation (niche) templates are created from this repo, and client sites are created from those.
+Web Tattva foundation template for the **Retail Store & E-commerce** family in the **Indian Traditional** style (demo: **Kaveri Heritage Silks**, Jaipur).
 
-- **Stack:** Next.js 16 (App Router) · React 19 · TypeScript (strict) · Tailwind CSS 4 · shadcn/ui · next/font · zod · react-hook-form · motion · pnpm
-- **Output:** static export (`out/`) that runs on Vercel or any static host. An opt-in server build is available for when the backend arrives.
-- **Content:** all text lives in `content/*.json` and `data/*.json`, validated by zod. Components contain no business text.
-- **Built in:** responsive header with mobile menu, footer, floating WhatsApp button with a prefilled message, sticky mobile call bar, contact form (stub or any HTTPS endpoint), click-to-load Google Map, lite YouTube embed, cookie notice, 404, legal pages, light/dark mode, per-page SEO metadata, Open Graph image, LocalBusiness JSON-LD, sitemap and robots, reduced-motion-aware animations, optional Lenis smooth scroll, a "lite" mode, and a demo badge.
+## Features
 
-Rules for working in this repo (for people and AI agents) are in [CLAUDE.md](CLAUDE.md).
+- **Indian Traditional Aesthetic:** 3 festive colour presets (`sindoor`, `peacock`, `saffron`), 2 Devanagari-friendly font pairings (`Eczar + Hind`, `Rozha One + Poppins`), temple-arch collection framing, and a **GSAP Rangoli/Mandala SVG line-draw divider** gated behind `<HeavyEffect>` (lazy-loaded, static SVG fallback in `lite` / `prefers-reduced-motion`).
+- **Complete Storefront Pages:** Home, Shop (filters, sort, pagination), Collections by Occasion, Collection Detail, Product Detail (interactive zoom gallery, variant picker, size chart modal, WhatsApp 'Ask about this saree' button, related products), Cart Drawer (with coupon codes & free shipping progress), Checkout UI (address, delivery, mock UPI/Card/COD), Order Success, Wishlist, Search, About, Contact, FAQ, and Legal/Policy pages (Shipping, Returns, Privacy, Terms).
+- **100% JSON-Driven & Static-Export Ready:** Strict zod validation (`pnpm validate`) across `content/*.json` and `data/*.json`, outputting pure static HTML/CSS/JS via `next build` (`output: 'export'`).
 
-## Requirements
-
-- Node.js 22 or newer
-- pnpm (the version is pinned in `package.json` → `packageManager`; run `corepack enable` once, or `npm i -g pnpm`)
-
-## Create a new site from this template
-
-### 1. Create the repository
-
-On GitHub: open [Web-Tattva/wt-base](https://github.com/Web-Tattva/wt-base) → **Use this template** → **Create a new repository**.
-
-Or with the GitHub CLI:
+## Getting Started
 
 ```bash
-gh repo create Web-Tattva/<new-repo> --template Web-Tattva/wt-base --public --clone
-cd <new-repo>
 pnpm install
+pnpm validate
 pnpm dev
 ```
 
-Open http://localhost:3000.
+### Verification Commands
 
-### 2. Fill in the content
+```bash
+pnpm validate   # Validate all JSON schemas & cross-file links/images
+pnpm lint       # ESLint check
+pnpm typecheck  # Next.js typegen + TypeScript strict check
+pnpm build      # Validate + static export build + postbuild cleanup
+```
 
-| File | What goes in it |
-| --- | --- |
-| `content/site.json` | Business name, tagline, category, contact (phone, WhatsApp, email, address, lat/lng, hours), social links, YouTube, navigation, footer, SEO defaults, compliance and feature flags, page copy (`pages`), UI labels (`ui`) |
-| `content/legal.json` | Privacy, terms, refund and shipping templates. `{{business.name}}`, `{{contact.email}}` and similar placeholders are filled from site.json. |
-| `data/services.json` | Services (each gets its own page at `/services/<slug>/`) |
-| `data/team.json`, `data/testimonials.json`, `data/stats.json` | Lists. Placeholder items carry `"sample": true` and show a "Sample" badge. |
-| `data/faqs.json`, `data/gallery.json` | FAQs and gallery images |
-| `public/images/` | Images. Drop JPG/PNG files in and run `pnpm images` to get WebP, then use the printed `width`/`height` in the JSON. |
-| `src/theme/tokens.ts`, `src/theme/fonts.ts` | Colours, radius, shadows, spacing, fonts |
+## Screenshots
 
-Run `pnpm validate` after editing. It checks every file against its schema and catches broken internal links, missing images, duplicate slugs, unknown legal placeholders and invalid opening hours.
-
-### 3. Go live checklist
-
-- [ ] `url` is the real domain (no trailing slash)
-- [ ] `demoBadge.enabled: false` (this turns on the strict live-site checks)
-- [ ] `seo.noindex: false`
-- [ ] No `"sample": true` items left; no example.com email or sample phone number
-- [ ] `compliance` reviewed: legal pages, `jurisdiction`, `gstin`, `grievanceOfficer`, `legalLastUpdated`. The legal text is a generic starting point, not legal advice.
-- [ ] `forms.endpoint` set to a form-handling HTTPS endpoint, or leave it empty and rely on phone/WhatsApp
-- [ ] `pnpm check && pnpm build` pass
-- [ ] Lighthouse mobile is 90+ for Performance, Accessibility, Best Practices and SEO
-
-## Commands
-
-| Command | What it does |
-| --- | --- |
-| `pnpm dev` | Dev server |
-| `pnpm validate` | Validate all content (also runs before every build) |
-| `pnpm lint` | ESLint |
-| `pnpm typecheck` | Generate route types + `tsc --noEmit` |
-| `pnpm check` | validate + lint + typecheck |
-| `pnpm build` | Validate, then static export to `out/` |
-| `pnpm build:server` | Validate, then a regular Next.js server build (`WT_OUTPUT=server`) |
-| `pnpm preview` | Serve `out/` locally after a build |
-| `pnpm images` | Convert JPG/PNG in `public/images` to optimised WebP |
-
-## Deploy
-
-### Vercel
-
-Import the repo. The defaults work (Framework: Next.js, Build command: `pnpm build`). Vercel serves the static export.
-If the install step complains about the pnpm version, add the environment variable `ENABLE_EXPERIMENTAL_COREPACK=1` so Vercel uses the version pinned in `packageManager`.
-
-### Any static host (Netlify, Cloudflare Pages, S3, cPanel...)
-
-Run `pnpm build` and upload the `out/` folder. Every page is a folder with an `index.html` (`trailingSlash: true`), so no rewrite rules are needed. Serve `404.html` as the not-found page.
-
-### Server mode (later, with a backend)
-
-Set `WT_OUTPUT=server` (or run `pnpm build:server`) to build a normal Next.js app with image optimisation. Then swap the function bodies in `src/lib/data.ts` for API/database calls. Pages and components do not change.
-
-## How the data layer works
-
-Pages only call async functions from `src/lib/data.ts`: `getSite()`, `getPage()`, `getServices()`, `getService()`, `getItem()`, `getTeam()`, `getTestimonials()`, `getFaqs()`, `getGallery()`, `getStats()`, `getLegalPages()`, `getLegalPage()`. Today they read and validate the JSON files. Later a backend replaces their bodies with the same return types. The contact form calls `submitForm()` from the client-safe `src/lib/forms.ts` (endpoint passed in as a prop), so content JSON never ships to the browser.
-
-## Adapting to a niche
-
-See **How to adapt this template to a niche** in [CLAUDE.md](CLAUDE.md).
-
-## Credits
-
-Brand icons: [Simple Icons](https://simpleicons.org) (CC0-1.0) and [Bootstrap Icons](https://icons.getbootstrap.com) (MIT). UI icons: [Lucide](https://lucide.dev) (ISC).
+| Desktop Home | Mobile Home (360px) | Cart Drawer & Coupon |
+| --- | --- | --- |
+| ![Desktop Home](docs/screenshots/desktop-home.png) | ![Mobile Home](docs/screenshots/mobile-home.png) | ![Cart Drawer](docs/screenshots/cart-drawer.png) |

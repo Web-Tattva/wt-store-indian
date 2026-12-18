@@ -36,8 +36,7 @@ export function HeroSection({ hero, externalLabel }: HeroSectionProps) {
       <Container className="grid items-center gap-10 lg:grid-cols-12">
         <div className="space-y-6 lg:col-span-6">
           {hero.eyebrow ? (
-            <Badge variant="secondary" className="border-highlight/30 bg-accent px-3 py-1 text-xs font-semibold text-accent-foreground">
-              <Icon name="sparkles" className="mr-1.5 size-3.5 text-highlight" />
+            <Badge variant="secondary" className="border-highlight/30 bg-accent px-3 py-1 text-xs font-semibold tracking-wide text-accent-foreground">
               {hero.eyebrow}
             </Badge>
           ) : null}
